@@ -1,0 +1,5 @@
+# 必需：解析 Word 分镜
+python-docx>=1.1
+
+# 可选：没有 CosyVoice2 时的兜底配音（pip install edge-tts）
+# edge-tts>=6.1

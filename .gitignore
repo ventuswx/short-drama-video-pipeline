@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 本地输出与运行时产物
+out/
+outputs/
+examples/out/
+*.mp4
+*.mp3
+*.wav
+report.json
+submissions.json
+episode_plan.json
+
+# 本机配置 / 凭据（正常也不会出现在仓库里）
+.short-drama-pipeline.json
+.env
+*.log
+
+# 系统垃圾
+.DS_Store
+Thumbs.db
+
+# 工具缓存
+.ruff_cache/
+.pytest_cache/
