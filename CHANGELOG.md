@@ -10,3 +10,4 @@
 - `run` 写出的 `episode_plan.json` 增加 `model` / `resolution` / `ratio` 字段。
 - 未找到即梦 CLI 时 `--dry-run` 不再中断（余额记为未知）；外部命令缺失或超时改为降级返回。
 - `SKILL.md` 补充 bash 与 cmd 两种续行写法，并加入示例 dry-run 命令。
+- README 改成更口语的写法，并新增英文版 `README.en.md`，两份顶部可互相切换。
